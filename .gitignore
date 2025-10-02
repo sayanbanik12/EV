@@ -1,0 +1,4 @@
+ev_hvac_env/
+__pycache__/
+*.pyc
+.env
